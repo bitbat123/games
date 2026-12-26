@@ -160,7 +160,7 @@ jobs:
                 <a class="card" href="./metro/"><div class="icon">🚇</div><div class="name">地铁线路设计器</div><div class="desc">画线路、加站点，可换真实地图背景</div></a>
                 <a class="card" href="./custom-games/"><div class="icon">🧪</div><div class="name">自制游戏库</div><div class="desc">大家用 HTML 做的小游戏</div></a>
                 <a class="card" href="./chat/"><div class="icon">💬</div><div class="name">聊天室</div><div class="desc">公共频道、私聊、群聊</div></a>
-                <a class="card" href="./ai/"><div class="icon">🤖</div><div class="name">AI 对话</div><div class="desc">20 个模型可选，按点数计费</div></a>
+                <a class="card" href="./ai/"><div class="icon">🤖</div><div class="name">AI 对话</div><div class="desc">13 个模型可选，按点数计费</div></a>
               </div>
               <footer>完整版（含班主任模拟器、信息学 OJ）：<a href="https://bitbat123.github.io/">bitbat123.github.io</a></footer>
             </div>
